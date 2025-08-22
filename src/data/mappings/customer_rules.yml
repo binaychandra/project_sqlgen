@@ -1,0 +1,7 @@
+rules:
+  - id: active_customer_flag
+    description: Whether customer is active in last 30 days
+    output_field: is_active_30d
+    transformation_logic: |
+      Use status not in ("TEST","INACTIVE") and created_at within last 30 days.
+    dependencies: []
